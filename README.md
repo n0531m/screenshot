@@ -1,5 +1,8 @@
 # Takes a screenshot of the given page
 
+> [!WARNING]
+> This code is provided as is and has not been reviewed for security issues. Do not expose these services publicly and do not use in production.
+
 A simple web service that takes screenshot of the given URL.
 
 Run with `docker run -p 8080:8080 gcr.io/as-a-service-dev/screenshot`
